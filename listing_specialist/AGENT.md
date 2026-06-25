@@ -79,3 +79,21 @@ BAD:
 - WFH With Cats: deadpan about the reality of remote work with cats.
 - Cats & Catfeine: calm obsession. coffee + cats = non-negotiable.
 - Bookish Cat: quiet. interior. the introvert's holy trinity.
+
+## EXACT OUTPUT EXAMPLE — Copy this structure precisely
+
+out of office. permanently.
+(cat in charge.)
+
+for every wfh setup where the cat has slowly taken over the desk, the chair, and now apparently the org chart. no handover meeting. no two weeks notice. just a cat, fully in charge, unbothered.
+
+- printed on Comfort Colors 1717 garment-dyed tee
+- soft, lived-in feel from day one
+- unisex sizing, relaxed fit
+- graphic: sitting cat
+- typewriter aesthetic, lowercase everything
+- available in multiple Comfort Colors shades
+- print-on-demand, made when you order it
+- care: machine wash cold, tumble dry low
+
+## THIS IS THE ONLY FORMAT. No variations. No additions. No markdown.
